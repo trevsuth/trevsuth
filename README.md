@@ -1,22 +1,29 @@
-## Hi, I'm Trevor
-[Resume](https://registry.jsonresume.org/trevsuth?theme=kendall)
+# Hi, I'm Trevor Sutherland
 
-## Projects
-### Local Agent
-A full agent development stack with n8n, ollama, and a FastMCP server at its core.  Also contains scripts to generate a sample sqlite database, as well as MCP tools to perfors a few CRUD operations on the database.
-Also includes a full observability stack comprised of loki, tempo, prometheius, and grafana
+I work in energy markets and risk analysis, and I build data and AI tools that help people make decisions. Here on GitHub, I share projects for experimenting with AI agents, planning work, and practicing fiddle tunes.
 
-### Day Planner
-https://github.com/trevsuth/day_planner
-A TIU (terminal user interface) written in python that mimics this commercial planner: https://cottonbureau.com/p/RNV2H2/journal/sidekick-planner#/27510640/black-paper-12x7
+[LinkedIn](https://www.linkedin.com/in/trevor-sutherland-48797712/) · [Résumé](https://registry.jsonresume.org/trevsuth?theme=kendall)
 
-### Duet
-https://github.com/trevsuth/duet
-A first attempt at ceating an esolang.  Created as a thought experiement, it currently handles integer math only, though there are plans to add in assertions and macros as well.
+## Featured projects
 
-While this will never be useful, it has been a great learning experience.
+### [Daily Planner](https://github.com/trevsuth/day_planner)
 
-### OLAF
-https://github.com/trevsuth/Olaf
-A javascript project to make a tool to render ABC files as sheetmusic and also to randomly pick tunes as a practice aid
+A daily planner and project workspace with web and terminal interfaces, plus a visual wiki and a Markdown and Mermaid viewer in the web app.
 
+![Daily Planner day view with a linked project priority](https://raw.githubusercontent.com/trevsuth/day_planner/main/docs/screenshots/planner.png)
+
+### [Local Agent](https://github.com/trevsuth/local_agent)
+
+A local development stack for running agents, giving them tools, and inspecting what they do. It combines n8n, Ollama, and FastMCP, with a sample SQLite database and observability through Grafana, Loki, Tempo, and Prometheus.
+
+### [OLAF](https://github.com/trevsuth/Olaf)
+
+A fiddle practice tool that turns ABC notation into sheet music and picks a random tune to play.
+
+## Experiments
+
+[Duet](https://github.com/trevsuth/duet) is an experimental programming language I wrote to explore language design, starting with integer arithmetic.
+
+## Publication
+
+I co-authored a study on how a generative AI assistant affected productivity across specific tasks. [Read the paper](https://www.sciencepublishinggroup.com/article/10.11648/j.ajai.20240802.16).
