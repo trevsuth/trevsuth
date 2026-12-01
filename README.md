@@ -12,6 +12,12 @@ A daily planner and project workspace with web and terminal interfaces, plus a v
 
 ![Daily Planner day view with a linked project priority](https://raw.githubusercontent.com/trevsuth/day_planner/main/docs/screenshots/planner.png)
 
+### [RateScan](https://github.com/trevsuth/ratescan)
+
+A local workbench that uses Ollama to extract utility rates from tariff PDFs. Reviewers can verify charges against source citations, correct extracted values, and approve schedules.
+
+![RateScan workbench showing model selection and a completed tariff scan](https://raw.githubusercontent.com/trevsuth/ratescan/main/docs/images/scan-workbench.jpg)
+
 ### [Local Agent](https://github.com/trevsuth/local_agent)
 
 A local development stack for running agents, giving them tools, and inspecting what they do. It combines n8n, Ollama, and FastMCP, with a sample SQLite database and observability through Grafana, Loki, Tempo, and Prometheus.
