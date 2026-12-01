@@ -30,6 +30,8 @@ A fiddle practice tool that turns ABC notation into sheet music and picks a rand
 
 [Duet](https://github.com/trevsuth/duet) is an experimental programming language I wrote to explore language design, starting with integer arithmetic.
 
-## Publication
+## Publications
 
 I co-authored a study on how a generative AI assistant affected productivity across specific tasks. [Read the paper](https://www.sciencepublishinggroup.com/article/10.11648/j.ajai.20240802.16).
+
+[Applying Robert A. Pape’s Denial Strategy to Computer Warfare](https://www.apus.edu/docs/apus/-/journals/gsis/gsis-01-02.pdf#page=67), *Global Security and Intelligence Studies* (2016).
